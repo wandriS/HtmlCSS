@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Pendaftaran</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>Registration</header>
+      <form action="#" class="form" onsubmit="return validatePhone()">
+        <!-- Nama -->
+        <div class="input-box">
+          <label for="">Nama Lengkap</label>
+          <input type="text" placeholder="Enter full name" required />
+        </div>
+        <!-- Nama -->
+
+        <!-- Email -->
+        <div class="input-box">
+          <label for="">Email</label>
+          <input type="text" placeholder="Enter email" required />
+        </div>
+        <!-- Email -->
+
+        <!-- No hp -->
+        <div class="column">
+          <div class="input-box">
+            <label for="">Nomor handphone</label>
+            <input
+              type="tel"
+              placeholder="Enter phone number"
+              id="noHp"
+              name="phone"
+              required
+            />
+          </div>
+          <!-- No hp -->
+
+          <!-- dd/mm/yy -->
+          <div class="input-box">
+            <label for="">Tanggal Lahir</label>
+            <input
+              type="date"
+              placeholder="Enter birthday"
+              max="2025-12-31"
+              required
+            />
+          </div>
+        </div>
+        <!-- dd/mm/yy -->
+
+        <!-- Gender -->
+        <div class="gender-box">
+          <h3>Gender</h3>
+          <div class="gender-option">
+            <div class="gender">
+              <input type="radio" name="gender" id="check-laki-laki" checked />
+              <label for="check-laki-laki">Laki Laki</label>
+            </div>
+            <div class="gender">
+              <input type="radio" name="gender" id="check-perempuan" />
+              <label for="check-perempuan">Perempuan</label>
+            </div>
+            <div class="gender">
+              <input type="radio" name="gender" id="check-lainnya" />
+              <label for="check-lainnya">Tidak ingin menyebutkan</label>
+            </div>
+          </div>
+        </div>
+        <!-- Gender -->
+
+        <!-- Address -->
+        <div class="input-box address">
+          <label for="">Alamat</label>
+          <input type="text" placeholder="Enter street address" required />
+          <input
+            type="text"
+            placeholder="Enter street address line 2"
+            required
+          />
+          <div class="column">
+            <div class="select-box">
+              <select id="country" required>
+                <option value="" hidden selected>Country</option>
+              </select>
+            </div>
+            <input type="text" placeholder="Enter you city" required />
+          </div>
+
+          <div class="column">
+            <input type="text" placeholder="Enter you region" required />
+            <input type="text" placeholder="Enter postal code" required />
+          </div>
+        </div>
+        <!-- Address -->
+
+        <button type="submit">Kirim</button>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
